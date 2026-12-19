@@ -444,6 +444,14 @@ This project demonstrates practical concepts in:
 - Streamlit deployment.
 
 ---
+🚀 Live Demo
+
+Explore the deployed IoT-Based Air Quality & Pollution Monitoring Dashboard:
+
+🔗 "Open Live Dashboard" (https://iot-based-air-quality-pollution-monitoring-dashboard-ceqdn3vxf.streamlit.app/)
+
+GitHub Repository:
+🔗 "View Source Code" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard)
 
 🏁 Conclusion
 
