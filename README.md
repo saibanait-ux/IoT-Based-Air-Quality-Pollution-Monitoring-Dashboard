@@ -210,6 +210,59 @@ Current Software Implementation
 The present project simulates the sensor and multi-node data layers in Python. It implements the data generation, analytics, alerts, visualization, and export functionality within Streamlit.
 
 ---
+📸 Project Screenshots
+
+1. Dashboard Overview
+
+"Dashboard Overview" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/IMG_20261219_111806.jpg?raw=true)
+
+2. Multi-Node Monitoring Network
+
+"Monitoring Network" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/IMG_20261219_111842.jpg?raw=true)
+
+3. Air Quality Analytics
+
+"Air Quality Analytics" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/IMG_20261219_112031.jpg?raw=true)
+
+4. Pollution Monitoring
+
+"Pollution Monitoring" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/IMG_20261219_112046.jpg?raw=true)
+
+5. Pollution Alerts
+
+"Pollution Alerts" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/IMG_20261219_112103.jpg?raw=true)
+
+6. Air Quality Forecasting
+
+"Air Quality Forecasting" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/IMG_20261219_112117.jpg?raw=true)
+
+7. Sensor Health Monitoring
+
+"Sensor Health" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/IMG_20261219_112130.jpg?raw=true)
+
+8. Sensor Data Explorer
+
+"Sensor Data Explorer" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/IMG_20261219_112256.jpg?raw=true)
+
+9. Monitoring Dashboard
+
+"Monitoring Dashboard" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/IMG_20261219_112309.jpg?raw=true)
+
+10. Environmental Analytics
+
+"Environmental Analytics" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/IMG_20261219_112323.jpg?raw=true)
+
+11. Sensor Performance
+
+"Sensor Performance" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/IMG_20261219_112334.jpg?raw=true)
+
+12. Pollution Distribution
+
+"Pollution Distribution" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/IMG_20261219_112349.jpg?raw=true)
+
+13. Distribution Across Monitoring Nodes
+
+"Distribution Across Monitoring Nodes" (https://github.com/saibanait-ux/IoT-Based-Air-Quality-Pollution-Monitoring-Dashboard/blob/main/distribution-across-monitoring-nodes.png?raw=true)
 
 🛠️ Technology Stack
 
